@@ -1,0 +1,10 @@
+Post-Migration Review
+
+Several assumptions documented
+during initial design were not
+revalidated after migration.
+
+Finding references:
+FD011
+FD014
+FD019

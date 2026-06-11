@@ -1,0 +1,9 @@
+Architecture Reassessment
+
+Finding FD019
+
+Operational changes introduced
+Internet-facing administrative endpoints.
+
+Original design assumptions
+may no longer be valid.

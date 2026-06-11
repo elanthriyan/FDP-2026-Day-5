@@ -1,0 +1,21 @@
+Partner Integration Review
+
+Current Design:
+
+Partner systems submit payment approvals through
+the Partner Integration Service.
+
+Authentication:
+Not required for trusted partner traffic.
+
+Review Observation:
+
+Partner identity is inferred from source network.
+
+Security Team Comment:
+
+This approach may allow spoofed requests if network
+controls are bypassed.
+
+Reference:
+TM008

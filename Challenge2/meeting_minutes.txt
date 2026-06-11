@@ -1,0 +1,13 @@
+Security Architecture Review
+
+Discussion Topic:
+
+Cloud migration changed several
+previous trust assumptions.
+
+Action:
+
+Review service authentication controls.
+
+Reference:
+FD012

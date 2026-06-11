@@ -1,0 +1,11 @@
+Security Steering Committee
+
+Discussion:
+
+Original deployment assumptions
+should be reviewed whenever
+services become externally accessible.
+
+Reference:
+
+FD019

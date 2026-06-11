@@ -1,0 +1,13 @@
+Architecture Review Meeting
+
+Discussion Item 4
+
+Concern raised regarding trust assumptions
+for external partner integrations.
+
+Action Item:
+
+Review threat mapping associated with
+partner request validation.
+
+Reference noted in review package.
